@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#">
+        <input type="text" id="name" placeholder="Tên sinh viên">
+        <input type="number" style="width: 56px;" id="age" placeholder="Tuổi">
+        <input type="text" id="class" placeholder="Lớp(VD: CNTT-12)">
+        
+        <button type="submit" id="btn-add">Thêm sinh viên</button>
+        <button id="btn-update" style="display: none;">Cập nhật</button>
+        <button id="btn-cancle" style="display: none;">Hủy</button>
+    
+    
+    </form>
+
+    <table border="1" id="studentTable">
+        <thead>
+            <th>STT</th>
+            <th>Tên sinh viên</th>
+            <th>Tuổi</th>
+            <th>Lớp</th>
+            <th>Hành động</th>
+        </thead>
+        <tbody id="tbody">
+
+        </tbody>
+    </table>
+
+    <ul id="studentList">
+        
+    </ul>
+
+    <script src="./bai1.js"></script>
+</body>
+</html>
